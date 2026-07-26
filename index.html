@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BECOME — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fafafa;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #eee; background: #111; }
+    a { color: #8ab4ff; }
+    .updated { color: #999; }
+  }
+  h1 { font-size: 1.8rem; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2em; border-bottom: 1px solid rgba(128,128,128,.25); padding-bottom: 6px; }
+  .updated { color: #666; font-size: .9rem; margin-top: 0; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 4px; }
+  a { color: #245aa8; }
+</style>
+</head>
+<body>
+
+<h1>BECOME — Privacy Policy</h1>
+<p class="updated">Last updated: July 26, 2026</p>
+
+<h2>The short version</h2>
+<p>Everything you write, record, or track in BECOME stays on your device. BECOME
+has no account system, no cloud database, no analytics, no advertising, no
+tracking SDKs, and no AI service. We cannot see your data because it is never
+sent to us.</p>
+
+<h2>What BECOME stores (locally only)</h2>
+<ul>
+  <li>Manifestation paths, Quanta, beliefs, reframes, and when-then plans</li>
+  <li>Journal entries, evidence, wins, reviews, and confidence check-ins</li>
+  <li>Vision boards and media you import (copied into the app's private storage)</li>
+  <li>Voice recordings you make (UUID-named files in the app's private directory)</li>
+  <li>Portals, ritual history, and reminder preferences</li>
+  <li>App settings, theme choice, and entitlement status</li>
+</ul>
+
+<h2>Where and how it is stored</h2>
+<ul>
+  <li>An encrypted SQLCipher database keyed by a random 256-bit key, generated on
+  your device.</li>
+  <li>Optional app lock: biometrics with a PIN fallback. The PIN is never
+  stored — only a key wrapped with PBKDF2-HMAC-SHA256 (210,000 iterations) and
+  AES-256-GCM.</li>
+</ul>
+
+<h2>Backups</h2>
+<p>Backups are created only when you ask, encrypted with a PIN you choose
+(AES-256-GCM, integrity-protected). A backup with a wrong PIN, or any sign of
+tampering, is rejected before a single record is restored. Backups exist only
+where you put them — we never receive a copy.</p>
+
+<h2>Notifications and widgets</h2>
+<p>Notification and widget content is redacted by default: generic copy only,
+never your journal text, intention wording, or evidence. You may explicitly
+approve specific text for a widget.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Notifications</strong> — requested only after an explanatory
+  onboarding screen, and only if you opt in.</li>
+  <li><strong>Microphone</strong> — requested only when you tap Record.</li>
+  <li><strong>Photos</strong> — requested only when you add board media;
+  chosen images are copied into private storage, so library access is not
+  retained afterward.</li>
+</ul>
+<p>Denying any permission leaves the written/readable experience fully usable.</p>
+
+<h2>Payments</h2>
+<p>Purchasing BECOME Plus uses Google Play's billing system. That transaction is
+between you and Google Play; BECOME stores only a local active/inactive flag
+on your device. No purchase or payment data is sent anywhere else, and BECOME
+never sees your payment details.</p>
+
+<h2>Data collection summary</h2>
+<p>BECOME does not collect, transmit, or share any personal data with us or any
+third party. There are no analytics or tracking libraries in the app.</p>
+
+<h2>Deleting your data</h2>
+<p>Settings → Privacy &amp; security → Delete all local data removes every
+database record, recordings, board media, backups you select, encryption
+keys, and cached widget payloads. This is immediate and irreversible.</p>
+
+<h2>Children</h2>
+<p>BECOME is not directed at children and is not designed to appeal primarily to
+children under 13.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the "Last updated" date above will change. Continued
+use of the app after an update means you accept the revised policy.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:nittureddy26@gmail.com">nittureddy26@gmail.com</a></p>
+
+</body>
+</html>
